@@ -15,17 +15,17 @@ public class TestCheckBox {
             }
 
 
-// Bản chất của biến status là gì?
-// ✅ status KHÔNG dùng để kiểm tra checkbox hiện tại
-// 👉 status dùng để ra lệnh cho hệ thống:
-/*
-status	Ý nghĩa
-true	Tôi MUỐN checkbox được tick
-false	Tôi MUỐN checkbox không được tick
-📌 Không quan tâm:
--Checkbox đang tick hay chưa
--Trạng thái ban đầu là gì */
-//Hàm chỉ điều khiển tick lên checkbox chứ không trả về giá trị nào cả nên không dùng "return"
+            // Bản chất của biến status là gì?
+            // ✅ status KHÔNG dùng để kiểm tra checkbox hiện tại
+            // 👉 status dùng để ra lệnh cho hệ thống:
+            /*
+            status	Ý nghĩa
+            true	Tôi MUỐN checkbox được tick
+            false	Tôi MUỐN checkbox không được tick
+            📌 Không quan tâm:
+            -Checkbox đang tick hay chưa
+            -Trạng thái ban đầu là gì */
+            //Hàm chỉ điều khiển tick lên checkbox chứ không trả về giá trị nào cả nên không dùng "return"
 
 
     }
