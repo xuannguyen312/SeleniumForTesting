@@ -10,7 +10,9 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import static table.testUItableDemo.getColumnHeaderName;
 import static table.testUItableDemo.getTableCellValue;
+
 
 public class mainruntable {
     public static void main(String[] args) throws InterruptedException {
@@ -33,8 +35,10 @@ public class mainruntable {
         Thread.sleep(5000);
 
         String locatorTable = "//table[@id='product']/";
-        String value = getTableCellValue(driver, locatorTable, 2,"Course");
-        System.out.println(value); // Selenium WebDriver With Java
+        //String value = getTableCellValue(driver, locatorTable, 2,"Course");
+        //System.out.println(value); // Selenium WebDriver With Java
+        String getHeaderName = getColumnHeaderName(driver, locatorTable, 1);
+        System.out.println(getHeaderName);
 
     }
 }

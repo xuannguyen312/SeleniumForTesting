@@ -13,8 +13,17 @@ public class testUItableDemo {
         WebElement cellElement = driver.findElement(byCell);
         return cellElement.getText();
     }
-}
 
+    public static String getColumnHeaderName(WebDriver driver, String locatorTable, int colindex) {
+        String locatorCell = "/tr[1]/th[%d]";
+        String fullLocatorCell = locatorTable + locatorCell;
+        String cellWithColRow = String.format(fullLocatorCell, colindex);
+        By byCell = By.xpath(cellWithColRow);
+        WebElement cellElement = driver.findElement(byCell);
+        return cellElement.getText();
+    }
+
+}
 /*
 Cấu trúc chung của bảng
 <table>   <!-- bảng -->
